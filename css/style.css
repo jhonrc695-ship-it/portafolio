@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+header {
+  background: #1f4e79;
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+main {
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+button {
+  background: #1f4e79;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+body.oscuro {
+  background: #111827;
+  color: #e5e7eb;
+}
